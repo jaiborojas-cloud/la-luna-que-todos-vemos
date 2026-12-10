@@ -1,6 +1,6 @@
 # MENTEMONEDA — La planta de flores amarillas
 
-*Sesión: 25 de noviembre de 2026*
+*Sesiones: 25 de noviembre y 10 de diciembre de 2026*
 
 > **Qué es este archivo:** el registro de una experiencia vivida, contada por Jaibo. Sus palabras van tal como las escribió, con la ortografía corregida y sin cambiar nada más. Lo que no es suyo está marcado como observación de Claude.
 
@@ -21,6 +21,18 @@
 > «Está creciendo, y no solo eso: he recolectado las semillas para llevarlas a mi pueblo y esparcirlas.»
 
 > «Es como la decisión que tomé en algún punto, es bastante parecida. Para ser honesto, no sé el género. Varios días pasados, mientras recolecto las semillas, he pensado en que esos momentos lleguen a pasar. Me he imaginado todas las posibilidades y no las cubro, pero sé que tienen que observar.»
+
+## El primer lote
+
+*10 de diciembre de 2026*
+
+> «He esparcido el primer lote de semillas.»
+
+### Eco: Rovelli
+
+El mismo día, Jaibo compartió la página 142 de *El orden del tiempo*, de Carlo Rovelli. Ahí Rovelli agradece a John Wheeler y Bryce DeWitt, a quienes llama sus padres espirituales. Luego dice que los seres humanos somos «esa red de encuentros e intercambios». Añade que los pensamientos y emociones que nos vinculan no necesitan que estemos en el mismo lugar ni en el mismo tiempo: cruzan mares y decenios.
+
+**Conexión, observación de Claude:** las semillas hacen eso mismo con el encuentro del rancho. Lo que pasó entre Jaibo y la planta sale del patio y sigue sin él presente. Si germinan, dónde y quién las mira ya no depende de él: «tienen que observar». El Wheeler que Rovelli agradece es el de «it from bit», que entra en la obra en [02-estado-de-la-cuestion.md §3.11](../ontologia-relacional/02-estado-de-la-cuestion.md) (rama `camino-g-wheeler`).
 
 ## El ecosistema del patio
 
@@ -63,6 +75,7 @@ Registradas como posibles, no como decididas:
 - **El reconocimiento mutuo:** «sentí que me observó y yo la observé»; la relación ocurre antes que cada uno por separado.
 - **La irreproducibilidad de cada mirada:** «dudo que alguien más la observara como yo».
 - **La decisión como semilla:** se suelta sin poder cubrir todas las posibilidades; el encuentro depende de que otros observen.
+- **La red de encuentros (Rovelli):** el encuentro sigue en las semillas, lejos del lugar y del momento en que ocurrió.
 - **Receptáculo diferente:** una misma cabezuela da frutos distintos. Resuena con lo que Jaibo dijo de las decisiones: algunas llegan muy lejos y otras se quedan en el camino.
 
 ---
