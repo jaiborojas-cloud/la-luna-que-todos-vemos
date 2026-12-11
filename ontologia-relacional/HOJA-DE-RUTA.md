@@ -323,7 +323,7 @@ paso).
 - `extraccion-ideas/indice.md` — 36 unidades de las notas (25 de núcleo).
 - `extraccion-ideas/indice-obra.md` — 16 unidades de la obra original.
 - `extraccion-ideas/unidades/` y `unidades-obra/` — las unidades individuales.
-- `extraccion-ideas/notas-crudas/` — las 10 notas fuente.
+- `extraccion-ideas/notas-crudas/` — las 11 notas fuente.
 - `ontologia-relacional/02-estado-de-la-cuestion.md` — Camino G.
 - `ontologia-relacional/H-salto-intra-inter-sistema.md` — Camino H.
 - `ontologia-relacional/A-bisagra-inferencia-activa-buen-regulador.md` — Camino A.
